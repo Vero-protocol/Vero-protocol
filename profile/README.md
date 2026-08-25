@@ -18,6 +18,13 @@ A modular, audit-ready security infrastructure for the Stellar network. Vero rep
 - 👁️ **Eyes** — `vero-guardian-dashboard`: the command center for human validators, enabling on-chain audits and task management.
 - 🌉 **Bridge** — `vero-relayer-service`: the automated event-to-task pipeline connecting GitHub activity to Stellar transactions.
 
+## Why Vero exists
+
+Who this is for, what problem it solves, and how we measure whether it is working:
+
+- [Initial Wedge and ICP](../docs/product/initial-wedge-and-icp.md) — the first user and the problem they have
+- [North-Star Metric](../docs/product/north-star-and-launch-metrics.md) — what success means and how it is measured
+
 ## Repositories
 
 | Repo | What it does | Stack |
